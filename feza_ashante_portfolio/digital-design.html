@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Design | Feza Ashante Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        .skill-detail-page {
+            padding: 120px 0 60px;
+            min-height: 100vh;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 40px;
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s ease;
+        }
+
+        .back-btn:hover {
+            transform: translateX(-5px);
+            color: var(--accent-color);
+        }
+
+        .detail-content {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            margin-top: 20px;
+        }
+
+        .detail-hero {
+            margin-bottom: 40px;
+        }
+
+        .detail-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            background: linear-gradient(45deg, #fff, #ff00ff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .detail-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .detail-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .content-section {
+            margin-bottom: 30px;
+        }
+
+        .content-section h3 {
+            color: #ff00ff;
+            margin-bottom: 15px;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .tag {
+            background: rgba(255, 0, 255, 0.1);
+            border: 1px solid #ff00ff;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cursor-glow"></div>
+    <nav>
+        <div class="logo">FEZA ASHANTE<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#skills">Skills</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="skill-detail-page">
+        <div class="container">
+            <a href="index.html#skills" class="back-btn">← Back to Skills</a>
+
+            <div class="detail-hero">
+                <h1>Digital Design</h1>
+                <p class="lead">Creating visual content and intuitive interfaces for the digital age.</p>
+            </div>
+
+            <div class="hero-image-container">
+                <img src="images/dig.jpg" alt="Digital Design">
+            </div>
+
+            <div class="detail-content">
+                <div class="detail-grid">
+                    <div class="main-info">
+                        <section class="content-section">
+                            <h3>Focus Area</h3>
+                            <p>Digital Design involves creating visual content for digital platforms. It combines art
+                                and technology to communicate ideas and solve problems through layout, typography, and
+                                color theory.</p>
+                        </section>
+
+                        <section class="content-section">
+                            <h3>Key Concepts</h3>
+                            <ul>
+                                <li><strong>UI/UX Design:</strong> Creating user-friendly interfaces and positive user
+                                    experiences.</li>
+                                <li><strong>Visual Branding:</strong> Developing consistent logos, color schemes, and
+                                    aesthetic styles for projects like ZERO-G COUTURE.</li>
+                                <li><strong>Graphic Assets:</strong> Designing banners, icons, and social media content
+                                    using modern tools.</li>
+                            </ul>
+                        </section>
+
+                        <section class="content-section">
+                            <h3>Creative Tools</h3>
+                            <p>I utilize a variety of tools to bring my ideas to life:</p>
+                            <ul>
+                                <li><strong>Canva & Figma:</strong> For rapid prototyping and layout design.</li>
+                                <li><strong>Adobe Creative Cloud:</strong> Exploring professional-grade tools for
+                                    advanced editing.</li>
+                            </ul>
+                        </section>
+                    </div>
+
+                    <div class="sidebar">
+                        <div class="content-section">
+                            <h3>Design Stack</h3>
+                            <div class="tags">
+                                <span class="tag">Figma</span>
+                                <span class="tag">Canva</span>
+                                <span class="tag">UI/UX</span>
+                                <span class="tag">Branding</span>
+                            </div>
+                        </div>
+
+                        <div class="content-section" style="margin-top: 40px;">
+                            <h3>Current Work</h3>
+                            <p>Designing the futuristic aesthetic of the ZERO-G COUTURE brand, focusing on high-tech and
+                                sleek visual elements.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Feza Ashante Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logical Thinking & Analysis | Feza Ashante Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        .skill-detail-page {
+            padding: 120px 0 60px;
+            min-height: 100vh;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 40px;
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s ease;
+        }
+
+        .back-btn:hover {
+            transform: translateX(-5px);
+            color: var(--accent-color);
+        }
+
+        .detail-content {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+        }
+
+        .detail-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            background: linear-gradient(45deg, #fff, #9d50bb);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .content-section h3 {
+            color: #9d50bb;
+            margin-bottom: 15px;
+            font-family: 'Orbitron', sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cursor-glow"></div>
+    <nav>
+        <div class="logo">FEZA ASHANTE<span>.</span></div>
+    </nav>
+    <main class="skill-detail-page">
+        <div class="container">
+            <a href="index.html#skills" class="back-btn">← Back to Skills</a>
+            <div class="detail-hero">
+                <h1>Logical Thinking & Analysis</h1>
+                <p class="lead">Using reasoning and data to make informed decisions and optimize systems.</p>
+            </div>
+
+            <div class="hero-image-container">
+                <img src="images/logical.png" alt="Logical Thinking">
+            </div>
+            <div class="detail-content">
+                <section class="content-section">
+                    <h3>Strategic Reasoning</h3>
+                    <p>Using logic to analyze situations step-by-step, understanding cause and effect, and improving
+                        efficiency in both programming and system management.</p>
+                </section>
+                <section class="content-section">
+                    <h3>Core Competencies</h3>
+                    <ul>
+                        <li>Step-by-step situational analysis</li>
+                        <li>Fact-based decision making</li>
+                        <li>Cause and effect mapping</li>
+                        <li>System efficiency optimization</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

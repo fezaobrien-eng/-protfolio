@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Strategy | Feza Ashante Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        .skill-detail-page {
+            padding: 120px 0 60px;
+            min-height: 100vh;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 40px;
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s ease;
+        }
+
+        .back-btn:hover {
+            transform: translateX(-5px);
+            color: var(--accent-color);
+        }
+
+        .detail-content {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+        }
+
+        .detail-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            background: linear-gradient(45deg, #fff, #1da1f2);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .content-section h3 {
+            color: #1da1f2;
+            margin-bottom: 15px;
+            font-family: 'Orbitron', sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cursor-glow"></div>
+    <nav>
+        <div class="logo">FEZA ASHANTE<span>.</span></div>
+    </nav>
+    <main class="skill-detail-page">
+        <div class="container">
+            <a href="index.html#skills" class="back-btn">← Back to Skills</a>
+            <div class="detail-hero">
+                <h1>Social Media Strategy</h1>
+                <p class="lead">Planning and engaging with digital communities to build brand presence.</p>
+            </div>
+
+            <div class="hero-image-container">
+                <img src="images/social.png" alt="Social Media Strategy">
+            </div>
+            <div class="detail-content">
+                <section class="content-section">
+                    <h3>Engagement & Growth</h3>
+                    <p>Planning how to use social media platforms effectively by creating schedules, understanding
+                        trends, and measuring audience interaction.</p>
+                </section>
+                <section class="content-section">
+                    <h3>Focus Areas</h3>
+                    <ul>
+                        <li>Content scheduling & consistent posting</li>
+                        <li>Audience behavior analysis</li>
+                        <li>Hashtag and trend monitoring</li>
+                        <li>Measuring engagement (likes, shares)</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

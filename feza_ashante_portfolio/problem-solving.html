@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problem Solving | Feza Ashante Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        .skill-detail-page {
+            padding: 120px 0 60px;
+            min-height: 100vh;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 40px;
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s ease;
+        }
+
+        .back-btn:hover {
+            transform: translateX(-5px);
+            color: var(--accent-color);
+        }
+
+        .detail-content {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+        }
+
+        .detail-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            background: linear-gradient(45deg, #fff, #ff4d4d);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .content-section h3 {
+            color: #ff4d4d;
+            margin-bottom: 15px;
+            font-family: 'Orbitron', sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cursor-glow"></div>
+    <nav>
+        <div class="logo">FEZA ASHANTE<span>.</span></div>
+    </nav>
+    <main class="skill-detail-page">
+        <div class="container">
+            <a href="index.html#skills" class="back-btn">← Back to Skills</a>
+            <div class="detail-hero">
+                <h1>Problem Solving</h1>
+                <p class="lead">Finding effective solutions to technical and real-world challenges.</p>
+            </div>
+
+            <div class="hero-image-container">
+                <img src="images/solv.jpg" alt="Problem Solving">
+            </div>
+            <div class="detail-content">
+                <section class="content-section">
+                    <h3>Analytical Approach</h3>
+                    <p>The ability to identify problems clearly, break them down into smaller parts, and test various
+                        solutions until the best one is found.</p>
+                </section>
+                <section class="content-section">
+                    <h3>Methodology</h3>
+                    <ul>
+                        <li>Problem identification & root cause analysis</li>
+                        <li>Decomposition (breaking complex problems down)</li>
+                        <li>Testing and iterative improvement</li>
+                        <li>Learning from failure and adapting</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
